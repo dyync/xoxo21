@@ -2213,7 +2213,7 @@ def create_app():
 
                             video_noise_aug_strength=gr.Slider(0.1, 0.9, step=0.1, value=0.1, label="noise_aug_strength", info=f"Choose noise_aug_strength.")
 
-                            video_fps=gr.Slider(1, 30, step=1, value=10, label="decode_chunk_size", info=f"Choose decode_chunk_size.")
+                            video_fps=gr.Slider(1, 30, step=1, value=10, label="video_fps", info=f"Choose video_fps.")
                 
                     with gr.Column(scale=1):
                         with gr.Row() as row_video_output:
